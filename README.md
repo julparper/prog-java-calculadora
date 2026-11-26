@@ -8,5 +8,5 @@ Voy a separar el problema en dos partes:
 
 ## Diagrama de Clases
 
-![Diagrama de clases](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/julparper/prog-java-calculadora/main/disenyo/clases.pu)
+![Diagrama de clases](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/julparper/prog-java-calculadora/refs/heads/main/disenyo/clases.pu)
 
